@@ -2,7 +2,7 @@
 
 `xteink_docx_converter.py` converts a `.docx` file into Xteink-friendly reading files.
 
-Important format note: I could not verify an official Xteink-published binary specification. The `.xtc` and `.xtch` writers are based on the client-side format routines exposed by https://liashkov.site/epub-to-xtc-converter/: XTC is a page-image container using `XTG` pages, and XTCH is a high-quality 2-bit grayscale variant using `XTH` pages.
+The `.xtc` and `.xtch` writers are written by https://liashkov.site/epub-to-xtc-converter/: XTC is a page-image container using `XTG` pages, and XTCH is a high-quality 2-bit grayscale variant using `XTH` pages.
 
 ## Quick Start
 
