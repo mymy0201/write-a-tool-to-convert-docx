@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Project specific exclusions
+outputs/Converted/
+work/pdf_converted/
+outputs/\[Đỗ Nguyên\] Ẩn tàng thư Dantalian 7.docx
