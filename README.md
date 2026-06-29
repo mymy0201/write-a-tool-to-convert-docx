@@ -29,14 +29,6 @@ book.docx
 Converted\book.epub
 ```
 
-The batch file uses the bundled Codex Python runtime on this machine and falls back to `python` if that runtime is not present.
-
-On this machine, use the bundled Python runtime if system Python is not configured:
-
-```powershell
-& 'C:\Users\phamt\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' .\xteink_docx_converter.py .\book.docx
-```
-
 ## Export One Output At A Time
 
 Each command below creates exactly one deliverable. Use `-o` to choose the output file name. If `-o` is omitted, the file is written beside the input DOCX with the matching extension.
